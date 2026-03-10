@@ -1,0 +1,10 @@
+# Maven outputs
+**/target/
+**/test/
+dependency-reduced-pom.xml
+
+# IDE outputs
+.idea/
+*.iml
+out/
+
